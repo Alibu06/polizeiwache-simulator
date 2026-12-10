@@ -1,0 +1,26 @@
+/* Briefbogen DIN 5008 Form B */
+
+
+.bbg { position: relative; width: 210mm; height: 297mm; background: #fff; color: #1a1a1a; font-family: 'Source Sans 3', Arial, sans-serif; font-size: 10.5pt; line-height: 1.42; overflow: hidden; box-sizing: border-box; }
+.bbg * { box-sizing: border-box }
+.bbg .lg { position: absolute; left: 25mm; top: 13mm }
+.bbg .kz { position: absolute; right: 20mm; top: 15mm; text-align: right; font-size: 8pt; line-height: 1.45; color: #4b5563 }
+.bbg .kz b { color: #0B2D5B; font-size: 8.5pt }
+.bbg .rule { position: absolute; left: 25mm; right: 20mm; top: 34mm; height: 0.5mm; background: #0B2D5B }
+.bbg .abs { position: absolute; left: 25mm; top: 47mm; width: 80mm; font-size: 7pt; color: #4b5563; border-bottom: .2mm solid #9ca3af; padding-bottom: .6mm; white-space: nowrap }
+.bbg .an { position: absolute; left: 25mm; top: 54mm; width: 80mm; height: 27.3mm; font-size: 10.5pt; line-height: 1.3 }
+.bbg .info { position: absolute; left: 125mm; top: 50mm; width: 65mm; font-size: 8.5pt; line-height: 1.5; color: #374151 }
+.bbg .info td { padding: 0; vertical-align: top } .bbg .info td:first-child { color: #6b7280; padding-right: 3mm; white-space: nowrap }
+.bbg .info .nm { color: #0B2D5B; font-weight: 700 }
+.bbg .txt { position: absolute; left: 25mm; right: 20mm; top: 98.5mm }
+.bbg .txt p { margin: 0 0 3.4mm }
+.bbg .txt .betr { font-weight: 700; margin-bottom: 7mm }
+.bbg .txt .hl { background: #fff3a6 }
+.bbg .txt .cur { display: inline-block; width: 1px; height: 4.2mm; background: #000; vertical-align: -.8mm }
+.bbg .fm { position: absolute; left: 5mm; width: 4mm; height: .2mm; background: #9ca3af }
+.bbg .fuss { position: absolute; left: 25mm; right: 20mm; bottom: 10mm; font-size: 6.8pt; line-height: 1.45; color: #4b5563; display: flex; justify-content: space-between; padding-top: 2.5mm }
+.bbg .fuss::before { content: ''; position: absolute; left: 0; right: 0; top: 0; height: .7mm; background: linear-gradient(90deg, #000 0 33.3%, #D70000 33.3% 66.6%, #FFCC00 66.6%) }
+.bbg .fuss div { flex: none; white-space: nowrap } .bbg .fuss b { color: #0B2D5B }
+.bbg .seite { position: absolute; right: 20mm; bottom: 4.5mm; font-size: 7pt; color: #6b7280 }
+
+@media print { body * { visibility: hidden } .druck, .druck * { visibility: visible } .druck { position: fixed; left: 0; top: 0; transform: none !important } @page { size: A4; margin: 0 } }
